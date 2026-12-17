@@ -1,7 +1,7 @@
 # PHIẾU NỘP BÀI – HACKATHON 01 (150 PHÚT)
 
 - **Mã đề:** 01
-- **Họ và tên:** Nguyễn Quang Huy
+- **Họ và tên:** Nguyễn Thế Kiên
 - **Lớp:** CNTT3
 - **Link repository GitHub:** https://github.com/fisher9126/CNTT3_AIDD_Session09_exam
 - **Hệ điều hành:** macOS
