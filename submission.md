@@ -3,7 +3,6 @@
 - **Mã đề:** 01
 - **Họ và tên:** Nguyễn Thế Kiên
 - **Lớp:** CNTT3
-- **Link repository GitHub:** https://github.com/fisher9126/CNTT3_AIDD_Session09_exam
 - **Hệ điều hành:** macOS
 - **Phiên bản Java, Gradle, Node:** Java 17.0.18 (Corretto 17), Gradle 9.8.1, Node v22.18.0 (npm 10.9.3)
 
